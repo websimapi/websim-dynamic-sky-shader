@@ -1,3 +1,5 @@
+import * as THREE from 'three';
+
 export const VolumetricLightShader = {
   uniforms: {
     time: { value: 0 },
